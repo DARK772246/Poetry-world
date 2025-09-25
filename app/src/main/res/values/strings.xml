@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quotes &amp; Motivation</string>
+    <string name="all_quotes">All Quotes</string>
+    <string name="favorites">Favorites</string>
+    <string name="categories">Categories</string>
+    <string name="inspirational">Inspirational</string>
+    <string name="love">Love</string>
+    <string name="life">Life</string>
+    <string name="funny">Funny</string>
+    <string name="search_quotes">Search quotes…</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="quote_copied">Quote copied to clipboard</string>
+    <string name="daily_quote">Your Quote of the Day</string>
+    <string name="no_favorites">No favorite quotes yet</string>
+</resources>
